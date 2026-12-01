@@ -1,0 +1,16 @@
+# 새 프로젝트를 만들 때 이 파일을 프로젝트 맨 위에 .gitignore 이름으로 복사한다.
+# 민감 정보 규칙: manual/rules/records.md
+
+# 비밀 값
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# 커밋하지 않는 원문 보관
+private/
+
+# 운영체제가 만드는 파일
+.DS_Store
+Thumbs.db
