@@ -2,6 +2,12 @@
 
 v1.0은 매뉴얼 정의가 끝났다고 선언하는 시점에 붙인다. 그 전까지는 v0.x로 관리한다.
 
+## v0.16 (2026-12-01)
+- 소프트웨어 모듈 추가 (D-007, D-014): `modules/software/requirements.md`(사용자 시나리오, R- 요구사항, 비기능 요구 체크리스트, MVP, 요구사항 변경, 전문 검토 신호), `modules/software/architecture.md`(구조·기술 결정을 결정 대장으로, 설계 문서, 구성요소 사이의 약속, 큰 시스템 저장소 구조, 기술별 지식).
+- 양식 추가: `templates/software-requirements.md`, `templates/software-architecture.md` (결과물이라 `design/`에 둔다).
+- core.md 안내표에 모듈 두 줄, ID 표에 `R-` 추가.
+- **기존 프로젝트에서 할 일**: 소프트웨어를 만드는 엄격 강도 프로젝트라면, 지금 단계에 맞춰 `design/requirements.md`부터 만들지 묻는다. 다른 프로젝트는 할 일 없음.
+
 ## v0.15 (2026-12-01)
 - 핵심 원칙 7 추가: 민감 정보는 기록에 남기지 않는다.
 - rules/records.md "민감 정보": 종류별 처리(비밀 값, 개인정보, 사적인 내용, 기밀), `private/` 폴더, 커밋 전 확인, push 전 공개 여부 확인, 이미 커밋했을 때의 절차.

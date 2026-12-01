@@ -23,4 +23,5 @@
 ## 지금 있는 모듈
 | 파일 | 상태 |
 |---|---|
-| `software/` (requirements.md, architecture.md) | 아직 없음. 구조만 정함 (템플릿 pm의 D-007 미결, D-014 결정) |
+| `software/requirements.md` | 요구사항, 비기능 요구, MVP 범위, 요구사항 변경 (v0.16) |
+| `software/architecture.md` | 구조·기술 결정, 설계 문서, 구성요소 사이의 약속, 큰 시스템 (v0.16) |

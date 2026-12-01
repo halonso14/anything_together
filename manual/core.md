@@ -1,6 +1,6 @@
 # 프로젝트 운영 매뉴얼 (범용 템플릿) — 핵심
 
-매뉴얼 버전: **v0.15** (2026-12-01, 정의 중. 정의가 끝나면 v1.0)
+매뉴얼 버전: **v0.16** (2026-12-01, 정의 중. 정의가 끝나면 v1.0)
 
 이 매뉴얼은 나(사용자)와 Claude가 함께 일하는 방식을 정의한다.
 이 파일(core.md)은 항상 읽는 핵심 규칙이다. 세부 규칙은 `manual/rules/`에 있고, **아래 표의 상황이 되면 해당 파일을 먼저 읽고 따른다.** 같은 세션에서 이미 읽었으면 다시 읽지 않아도 된다.
@@ -15,7 +15,8 @@
 | 결정·가정·리스크·미결·폐기 등록 또는 변경, 충돌 확인 | `manual/rules/decisions.md` |
 | 프로세스를 바꾸거나 더함, `PROCESS.md` | `manual/rules/process.md` |
 | 매뉴얼 버전 차이, 회고에서 매뉴얼 수정안, 버전 올리기 | `manual/rules/manual.md` |
-| 강도가 엄격이고 소프트웨어를 만듦 | `manual/modules/software/` 안의 파일 (있을 때만) |
+| 강도가 엄격이고 소프트웨어를 만듦: 2단계, 요구사항 변경 | `manual/modules/software/requirements.md` |
+| 강도가 엄격이고 소프트웨어를 만듦: 3·4단계, 구조·기술 결정, 구성요소 사이의 약속 변경 | `manual/modules/software/architecture.md` |
 | pm/ 파일을 새로 만듦 | `manual/templates/`의 해당 양식 |
 
 ## 파일 위치와 ID
@@ -32,6 +33,7 @@
 | T- | 할 일 | TASKS.md |
 | F- | 기능 (엄격 강도) | TASKS.md |
 | P- | 프로세스 조정 | PROCESS.md |
+| R- | 요구사항 (소프트웨어 모듈) | `design/requirements.md` |
 
 모듈이 새 접두어를 쓰면 이 표에 추가한다(겹치지 않게).
 
