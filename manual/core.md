@@ -15,7 +15,7 @@
 | 결정·가정·리스크·미결·폐기 등록 또는 변경, 충돌 확인 | `manual/rules/decisions.md` |
 | 프로세스를 바꾸거나 더함, `PROCESS.md` | `manual/rules/process.md` |
 | 매뉴얼 버전 차이, 회고에서 매뉴얼 수정안, 버전 올리기 | `manual/rules/manual.md` |
-| 강도가 엄격이고 소프트웨어를 만듦 | `manual/modules/software.md` (있을 때만) |
+| 강도가 엄격이고 소프트웨어를 만듦 | `manual/modules/software/` 안의 파일 (있을 때만) |
 | pm/ 파일을 새로 만듦 | `manual/templates/`의 해당 양식 |
 
 ## 파일 위치와 ID
