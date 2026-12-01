@@ -2,6 +2,14 @@
 
 v1.0은 매뉴얼 정의가 끝났다고 선언하는 시점에 붙인다. 그 전까지는 v0.x로 관리한다.
 
+## v0.10 (2026-12-01)
+- 배포 구조 변경(D-006): 매뉴얼을 `manual/` 폴더로 묶고, CLAUDE.md 한 파일을 `core.md`(항상 읽음)와 `rules/`(상황별로 읽음: tasks, records, decisions, process, manual)로 나눔. 규칙 내용은 바꾸지 않음.
+- core.md에 "언제 무엇을 읽나" 표와 ID 접두어 표 추가.
+- 프로젝트 맨 위 `CLAUDE.md`는 `@manual/core.md`와 프로젝트 메모만 둔다. 양식: `manual/templates/project-CLAUDE.md`.
+- `manual/modules/README.md`: 모듈 머리말과 작성 규칙.
+- 업그레이드 절차 구체화: 버전 차이가 있으면 "기존 프로젝트에서 할 일"을 보여주고, 승인 후 적용해 `[프로세스]` 커밋.
+- **기존 프로젝트에서 할 일**: 맨 위 `CLAUDE.md`와 `templates/`를 지우고, 템플릿의 `manual/` 폴더를 복사한 뒤 `manual/templates/project-CLAUDE.md`를 맨 위 `CLAUDE.md`로 복사한다. 프로젝트 메모가 있었다면 새 CLAUDE.md의 메모 칸에 옮긴다.
+
 ## v0.9 (2026-12-01)
 - ID를 3자리로: `D-001`, `T-001`, `F-001`, `P-001`. 대화에서 ID를 말할 때는 제목을 함께 쓴다.
 - **기존 프로젝트에서 할 일**: pm/ 파일의 ID를 3자리로 바꾼다(D-01 → D-001). git 커밋 메시지의 옛 ID는 그대로 둔다.
